@@ -1,116 +1,57 @@
-<h1 align="center">Hi 👋, I'm Leniency Yowika</h1>
-<h3 align="center">Full Stack Developer | Aspiring DevOps Engineer | Problem Solver</h3>
+<h1 align="center">Hi, I'm LEad the Engineer 👋</h1>
+<h3 align="center">Cloud Engineering · DevOps · Backend Engineering</h3>
+<p align="center">Instrumentation & Controls Engineer | Building secure infrastructure, reliable APIs and automation solutions.</p>
+<p align="center">
+<a href="https://www.linkedin.com/in/leniency-yowika-62b899367/">LinkedIn</a> · <a href="https://medium.com/@lyowika">Medium</a> · <a href="https://x.com/LEadYowika">X</a> · <a href="mailto:lyowika@gmail.com">Email</a>
+</p>
+
+## About me
+
+I'm Leniency Yowika, an instrumentation and controls engineer and software developer expanding my expertise in cloud engineering through AltSchool Africa. My work connects industrial systems, backend development and cloud infrastructure.
+
+- Building secure AWS environments, automated workflows and backend APIs.
+- Applying Linux, networking, IAM and serverless services to practical engineering problems.
+- Interested in remote Cloud, DevOps, Platform and Backend Engineering opportunities.
+
+## Featured projects
+
+| Project | Engineering focus |
+|---|---|
+| [Secure AWS Backup & Audit System](https://github.com/Lyowika7/aws-secure-backup-audit-system) | Private VPC networking, EC2, S3 gateway endpoint, Bash/cron, Lambda, DynamoDB and least-privilege IAM. |
+| [TrustBridge API](https://github.com/Lyowika7/trustbridge-api) | Vendor verification and trust scoring API with Node.js, PostgreSQL, Prisma, Redis and authentication. |
+| [Volunteer Bridge](https://github.com/Lyowika7/volunteer-bridge-frontend) | Collaborative full-stack platform for volunteer projects, tasks and notifications. |
+| [MitchelCasimir](https://github.com/Lyowika7/MitchelCasimir) | Artist landing page and frontend development. |
+
+## Technical toolkit
+
+| Area | Technologies |
+|---|---|
+| Cloud & infrastructure | AWS (VPC, EC2, S3, Lambda, IAM, CloudWatch), Linux, Docker, GitHub Actions, Bash, Git |
+| Backend | Node.js, Express.js, Prisma, REST APIs, JWT, Python (serverless scripting) |
+| Data | PostgreSQL, Redis, DynamoDB, MongoDB, MySQL |
+| Frontend | React, TypeScript, JavaScript, Tailwind CSS |
+| Testing & deployment | Jest, Supertest, Postman, Render, Vercel |
+| Industrial automation | Siemens TIA Portal, Studio 5000, PLC ladder logic, HMI, instrumentation and controls |
+
+## Technical writing
+
+- [Building a Secure Two-Tier AWS Network Using a Bastion Host](https://medium.com/@lyowika/building-a-secure-two-tier-aws-network-using-a-bastion-host-90b85848a362)
+- [Building a Secure AWS Backup and Audit System — What I Built, What Broke, and How I Fixed It](https://medium.com/@lyowika/building-a-secure-aws-backup-and-audit-system-what-i-built-what-broke-and-how-i-fixed-it-de7c31369a05)
+
+## Current focus
+
+Deepening my skills in cloud infrastructure, CI/CD, infrastructure automation and platform reliability. I enjoy documenting what I build, including the failures and fixes along the way.
+
+## GitHub activity
 
 <p align="center">
-  I build responsive web applications, backend systems, and user-focused digital experiences.
-</p>
-
-<p align="center">
-  <a href="mailto:lyowika@gmail.com"><img src="https://img.shields.io/badge/Email-lyowika%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/leniency-yowika"><img src="https://img.shields.io/badge/LinkedIn-Leniency%20Yowika-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/LEadYowika"><img src="https://img.shields.io/badge/X-@LEadYowika-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-</p>
-
----
-
-## 💫 About Me
-
-- 💻 Full Stack Developer with interest in building useful, real-world web applications  
-- 🚀 Currently growing in backend engineering and DevOps  
-- 🤝 Open to collaborating on web development projects  
-- 🌱 Actively improving my skills in scalable systems, deployment, and cloud workflows  
-- 🎯 Interested in frontend, backend, and remote developer opportunities  
-
-
-## 🌱 Currently Learning
-
-- DevOps fundamentals
-- Cloud-based application hosting
-  
----
-
-## 🔥 Featured Project
-
-### Volunteer Bridge
-A platform designed to connect volunteers with meaningful opportunities, with features for project management, task assignment, notifications, and donations.
-
-**What I worked on:**
-- Backend development
-- Projects and tasks system
-- API integration
-- Frontend-backend connection
-- Deployment and debugging
-
----
-
-## 🛠 Tech Stack
-
-### Frontend
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-</p>
-
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black" />
-</p>
-
-### Database
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
-### Deployment & Tools
-<p>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lyowika7&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
+<img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Lyowika7&show_icons=true&theme=github_dark&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Lyowika7&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lyowika7&theme=radical&hide_border=true&layout=compact" />
+<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Lyowika7&theme=github-dark-blue&hide_border=true" />
 </p>
 
 ---
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Lyowika7&theme=radical&no-frame=true&no-bg=true&margin-w=10" />
-</p>
-
----
-
-## 📫 Let's Connect
-
-- **Email:** lyowika@gmail.com  
-- **LinkedIn:** www.linkedin.com/in/leniency-yowika  
-- **X:** x.com/LEadYowika  
-
----
-
-## ⚡ Personal Motto
 
 > Keep building. Keep learning. Keep showing up.
